@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8ebee0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Личная RPG-кампания</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-sky"></div>
+    <div class="ambient-cloud ambient-cloud-a"></div>
+    <div class="ambient-cloud ambient-cloud-b"></div>
+    <div class="ambient-sea"></div>
+    <div class="ambient-promenade"></div>
+    <div class="ambient-palms"></div>
+    <div class="ambient-sparkles"></div>
+  </div>
+
+  <div class="app-shell">
+    <div class="top-actions">
+      <button class="icon-btn ghost-btn" id="resetDemo" aria-label="Сбросить демо-состояние" title="Сбросить демо-состояние">↺</button>
+      <button class="icon-btn bell-btn" id="notifyBtn" aria-label="Открыть уведомления" title="Уведомления">
+        <span aria-hidden="true">🔔</span>
+        <span class="notify-count hidden" id="notifyCount"></span>
+      </button>
+    </div>
+
+    <main class="content" id="content" aria-live="polite"></main>
+
+    <nav class="bottom-nav" id="bottomNav" aria-label="Основная навигация">
+      <button type="button" data-tab="home" class="active">
+        <span class="nav-icon" aria-hidden="true">⌂</span>
+        <span class="nav-label">Дом</span>
+      </button>
+      <button type="button" data-tab="quests">
+        <span class="nav-icon" aria-hidden="true">🛡️</span>
+        <span class="nav-label">Квесты</span>
+      </button>
+      <button type="button" data-tab="life">
+        <span class="nav-icon" aria-hidden="true">📅</span>
+        <span class="nav-label">День</span>
+      </button>
+      <button type="button" data-tab="rewards">
+        <span class="nav-icon" aria-hidden="true">🎁</span>
+        <span class="nav-label">Награды</span>
+      </button>
+      <button type="button" data-tab="assistant">
+        <span class="nav-icon" aria-hidden="true">💬</span>
+        <span class="nav-label">Помощник</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="overlayRoot"></div>
+
+  <script src="app-meta.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

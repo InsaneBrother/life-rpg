@@ -1,0 +1,322 @@
+{
+  "profile": {
+    "level": 5,
+    "xp": 350,
+    "xpToNext": 500,
+    "stage": "Старт",
+    "mood": "Спокойный фокус",
+    "currentGoal": "Собрать живую версию приложения",
+    "tokens": 11,
+    "streakDays": 0,
+    "stats": {
+      "discipline": 28,
+      "body": 24,
+      "mind": 31,
+      "finance": 18,
+      "order": 23
+    },
+    "unlockedAvatarStates": [
+      "base",
+      "focus",
+      "growth",
+      "mind",
+      "rest"
+    ],
+    "avatarState": "base"
+  },
+  "quests": [
+    {
+      "id": "1e0af322-a9ac-409e-b09a-f641b6ab17fd",
+      "type": "daily",
+      "title": "25 минут глубокого фокуса",
+      "description": "Один честный рабочий отрезок без переключений.",
+      "xp": 34,
+      "tokens": 1,
+      "icon": "☀",
+      "statGains": {
+        "discipline": 2,
+        "mind": 1
+      },
+      "aiNote": "Не нужен идеальный день. Нужен один чистый кусок внимания.",
+      "rewardPreview": "Подойдёт 20 минут отдыха лёжа или одно длинное видео по таймеру.",
+      "createdAt": 1775085466692,
+      "completed": false,
+      "completedAt": null,
+      "steps": []
+    },
+    {
+      "id": "a31e8886-ff38-4bcf-8eac-a581ae9a3ac5",
+      "type": "daily",
+      "title": "Зарядка, вода и короткая прогулка",
+      "description": "Маленький ежедневный ритуал, чтобы тело не выпадало из кампании.",
+      "xp": 36,
+      "tokens": 1,
+      "icon": "☀",
+      "statGains": {
+        "discipline": 1,
+        "body": 2
+      },
+      "aiNote": "Тело любит не героизм, а повторяемость.",
+      "rewardPreview": "После такого лучше мягкое удовольствие, а не шумный слив.",
+      "createdAt": 1775085466692,
+      "completed": false,
+      "completedAt": null,
+      "steps": []
+    },
+    {
+      "id": "412734dc-0c8c-4193-b1ec-befa8b70c6bd",
+      "type": "side",
+      "title": "Прогулка у воды без ленты",
+      "description": "Короткое полезное ответвление, чтобы вернуть ясность голове и телу.",
+      "xp": 58,
+      "tokens": 1,
+      "icon": "✦",
+      "statGains": {
+        "body": 1,
+        "mind": 2
+      },
+      "aiNote": "Тихие шаги часто восстанавливают лучше, чем громкая мотивация.",
+      "rewardPreview": "После такого квеста лучше дать себе воздух и музыку.",
+      "createdAt": 1774999066692,
+      "completed": false,
+      "completedAt": null,
+      "steps": []
+    },
+    {
+      "id": "9936f646-2a9d-47d8-ba6e-a4f4c698cf5e",
+      "type": "main",
+      "title": "Разобрать финансы недели",
+      "description": "Увидеть деньги спокойно: лимиты, расходы и один реальный шаг роста.",
+      "xp": 110,
+      "tokens": 2,
+      "icon": "⚑",
+      "statGains": {
+        "discipline": 2,
+        "finance": 4,
+        "order": 2
+      },
+      "aiNote": "Чёткие цифры убирают туман и возвращают взрослое ощущение контроля.",
+      "rewardPreview": "Лучше наградить себя чисто, а не очередной импульсивной тратой.",
+      "createdAt": 1774912666692,
+      "completed": false,
+      "completedAt": null,
+      "steps": [
+        {
+          "id": "7829c6eb-9b32-4a23-a923-2218b358781e",
+          "title": "Открыть расходы недели",
+          "done": false
+        },
+        {
+          "id": "6d92b3a3-a65c-4e58-a7de-c6a9df76c06c",
+          "title": "Назвать один лишний слив",
+          "done": false
+        },
+        {
+          "id": "6184b8e5-50a0-43e9-ad34-2af2be1cfa96",
+          "title": "Выбрать следующий денежный шаг",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "3df4b390-eff7-4978-81e1-ba73b9c8c91c",
+      "type": "main",
+      "title": "Собрать живую версию приложения",
+      "description": "Довести Life RPG до состояния, когда им удобно пользоваться и с телефона, и с компьютера.",
+      "xp": 140,
+      "tokens": 2,
+      "icon": "⚑",
+      "statGains": {
+        "discipline": 3,
+        "mind": 3,
+        "order": 2
+      },
+      "aiNote": "Это шаг к системе, которая действительно будет помогать тебе держать ритм.",
+      "rewardPreview": "После блока подойдёт прогулка или отдых без ленты.",
+      "createdAt": 1774826266692,
+      "completed": false,
+      "completedAt": null,
+      "steps": [
+        {
+          "id": "d51169f8-0b38-4f85-bab5-b158c638a4d6",
+          "title": "Собрать единый экран квестов",
+          "done": false
+        },
+        {
+          "id": "73abe383-24a3-4409-adc0-462a573785a0",
+          "title": "Починить общий серверный стейт",
+          "done": false
+        },
+        {
+          "id": "98fad081-49e4-4bdc-93a0-3c42e9b15e42",
+          "title": "Довести попапы и уведомления",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "31cea725-fad5-4794-bbd7-67611d2a40bb",
+      "type": "life",
+      "title": "Сделать поездку мечты реальным планом",
+      "description": "Превратить далёкую мечту в конкретный маршрут, бюджет и первый шаг.",
+      "xp": 260,
+      "tokens": 4,
+      "icon": "∞",
+      "statGains": {
+        "discipline": 2,
+        "mind": 3,
+        "finance": 2
+      },
+      "aiNote": "Когда мечта получает структуру, она перестаёт быть декоративной.",
+      "rewardPreview": "Большие шаги заслуживают красивой и безопасной награды.",
+      "createdAt": 1774653466692,
+      "completed": false,
+      "completedAt": null,
+      "steps": [
+        {
+          "id": "79f2fdd8-f618-48ea-ac3b-cbd7c5e2802a",
+          "title": "Выбрать маршрут",
+          "done": false
+        },
+        {
+          "id": "f7a95ba9-64cc-494b-bb88-99a61f521c2d",
+          "title": "Понять сумму и срок",
+          "done": false
+        },
+        {
+          "id": "73863152-e179-4748-85d3-b84f6d90557e",
+          "title": "Сделать первый практический шаг",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "12f46aae-9669-442d-aa91-d3ba874b8ff1",
+      "type": "assistant",
+      "title": "Помощник на месте",
+      "text": "Пиши обычным языком. Я предложу квест, шаги, награду или мягкую корректировку ритма.",
+      "createdAt": 1775254666692,
+      "read": false,
+      "major": true
+    },
+    {
+      "id": "0b354ee1-17ca-4ee5-8d19-f2458200c209",
+      "type": "system",
+      "title": "Система готова",
+      "text": "Состояние хранится на сервере и доступно с телефона и компьютера.",
+      "createdAt": 1775251066692,
+      "read": true,
+      "major": true
+    }
+  ],
+  "assistant": {
+    "messages": [
+      {
+        "id": "31ffc310-df21-4bf0-b640-a4f5e9070872",
+        "role": "assistant",
+        "text": "Я рядом. Могу говорить нормально, предлагать квесты и просить подтверждение перед изменениями.",
+        "createdAt": 1775251066692
+      },
+      {
+        "id": "74e9e1da-4d57-47dc-bf8b-e752b8084dbc",
+        "role": "assistant",
+        "text": "Если напишешь цель, я превращу её в основной, побочный, ежедневный квест или жизненную цель.",
+        "createdAt": 1775251466692
+      },
+      {
+        "id": "843c842d-7196-4411-96c4-c24a0a29bc7a",
+        "role": "assistant",
+        "text": "Награды тоже подбираю аккуратно: без слепого разгона коротким контентом, сладким и лишними тратами.",
+        "createdAt": 1775251866692
+      }
+    ],
+    "pendingProposal": null,
+    "rewardHistory": [
+      {
+        "id": "38d09fb8-b1c6-4045-b59e-fa5a1b493bf4",
+        "title": "20 минут спокойного отдыха без ленты",
+        "tier": "small",
+        "tags": [
+          "rest"
+        ],
+        "createdAt": 1775171866692,
+        "accepted": true
+      }
+    ],
+    "riskProfile": {
+      "shortVideoSensitivity": 0.84,
+      "sugarSensitivity": 0.55,
+      "spendingSensitivity": 0.72
+    }
+  },
+  "rewards": {
+    "available": [
+      {
+        "id": "53506ba9-c931-433b-9134-d207477c1df3",
+        "tier": "medium",
+        "title": "Чистый вечер отдыха без задач",
+        "description": "Фильм, музыка или игра без долга на фоне.",
+        "cost": 4,
+        "tags": [
+          "rest"
+        ],
+        "unlockedAt": 1775240266692,
+        "redeemedAt": null,
+        "source": "За устойчивый темп последних дней"
+      }
+    ],
+    "history": [
+      {
+        "id": "85e9c7f2-aec3-4fd8-b931-c24518897084",
+        "tier": "small",
+        "title": "Неспешная прогулка с любимым треком",
+        "description": "Небольшая перезагрузка после рабочего блока.",
+        "cost": 0,
+        "tags": [
+          "outside",
+          "rest"
+        ],
+        "unlockedAt": 1774999066692,
+        "redeemedAt": 1775006266692,
+        "source": "За выполненный ежедневный квест"
+      }
+    ]
+  },
+  "meta": {
+    "version": 2,
+    "updatedAt": 1775258266692,
+    "lastCompletionAt": 1775225866692
+  },
+  "derived": {
+    "unreadCount": 1,
+    "averageStat": 25,
+    "dominantStat": "mind",
+    "lowestStat": "finance",
+    "questCounts": {
+      "main": 2,
+      "side": 1,
+      "daily": 2,
+      "life": 1,
+      "completed": 0
+    },
+    "avatarStateLabel": "База",
+    "avatarHint": "Повседневный спокойный образ.",
+    "protectionNote": "Система бережёт тебя: короткие видео выдаются редко, импульсивные траты подрезаются сильнее обычного, сладкие награды предлагаются осторожно.",
+    "lifeGoalTitle": "Сделать поездку мечты реальным планом",
+    "latestReward": {
+      "id": "53506ba9-c931-433b-9134-d207477c1df3",
+      "tier": "medium",
+      "title": "Чистый вечер отдыха без задач",
+      "description": "Фильм, музыка или игра без долга на фоне.",
+      "cost": 4,
+      "tags": [
+        "rest"
+      ],
+      "unlockedAt": 1775240266692,
+      "redeemedAt": null,
+      "source": "За устойчивый темп последних дней"
+    }
+  }
+}
